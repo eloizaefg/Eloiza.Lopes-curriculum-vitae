@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<!-- saved from url=(0114)file:///C:/Users/PDITA0000/OneDrive/Desktop/cv/Eloiza%20de%20F.%20G.%20Lopes%20%E2%80%94%20Curriculum%20Vitae.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eloiza de F. G. Lopes — Curriculum Vitae</title>
+
+  <!-- Fontes: uma para títulos, outra para corpo -->
+  <link href="./Eloiza de F. G. Lopes — Curriculum Vitae_files/css2" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary: #0f254f;    /* cor principal (azul escuro) */
+      --secondary: #f2f4f8;  /* cor secundária (fundo claro) */
+      --accent: #c62828;     /* destaque (vermelho) */
+      --muted: #6b7280;
+      --max-width: 1100px;
+    }
+
+    /* Reset simples */
+    *{ box-sizing: border-box; margin:0; padding:0; }
+    html,body{ height:100%; background:var(--secondary); color:#111827; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+
+    /* Layout principal */
+    .container{
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+
+    /* Menu fixo no topo */
+    nav{
+      position: fixed;
+      top:0;
+      left:0;
+      right:0;
+      background: var(--primary);
+      color: white;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    }
+    .nav-inner{
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 0.75rem 1rem;
+    }
+    .brand{
+      font-family: "Montserrat", serif;
+      font-weight:700;
+      letter-spacing:0.3px;
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap: 1rem;
+    }
+    nav a{
+      color: white;
+      text-decoration:none;
+      font-weight:600;
+      padding:0.4rem 0.6rem;
+      border-radius:6px;
+    }
+    nav a:hover, nav a:focus{
+      background: rgba(255,255,255,0.06);
+      outline: none;
+    }
+
+    /* Espaço top para o conteúdo por causa do nav fixo */
+    main{ padding-top:80px; }
+
+    /* Cabeçalho / Apresentação */
+    header.profile{
+      background: white;
+      border-radius: 12px;
+      padding: 1.25rem;
+      display:flex;
+      gap:1.25rem;
+      align-items:flex-start;
+      box-shadow: 0 6px 18px rgba(12, 20, 48, 0.06);
+    }
+
+    /* Order: name first, foto next, depois apresentação — implementado visualmente */
+    .profile-left{
+      min-width: 220px;
+      max-width: 280px;
+      text-align:center;
+    }
+    .profile-left h1{
+      font-family: "Montserrat", sans-serif;
+      color: var(--primary);
+      font-size: 1.45rem;
+      margin-bottom:0.6rem;
+    }
+    .photo{
+      width:170px;
+      height:170px;
+      border-radius:12px;
+      overflow:hidden;
+      margin: 0 auto 0.6rem;
+      border: 4px solid var(--secondary);
+      background: #eee;
+    }
+    .photo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .contact{
+      font-size:0.95rem;
+      color:var(--muted);
+      margin-top:0.6rem;
+    }
+    .btn-contact{
+      display:inline-block;
+      margin-top:0.6rem;
+      background:var(--accent);
+      color:white;
+      padding:0.45rem 0.65rem;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    .profile-right{
+      flex:1;
+      display:flex;
+      flex-direction:column;
+      gap:0.6rem;
+    }
+    .intro{
+      background: linear-gradient(90deg, rgba(242,244,248,1) 0%, rgba(255,255,255,1) 100%);
+      border-radius:8px;
+      padding:0.9rem;
+      font-size:1rem;
+      color:#111827;
+    }
+    .intro strong{ color:var(--primary); }
+
+    /* Sections grid */
+    .sections{
+      margin-top:1rem;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:1rem;
+    }
+
+    section.card{
+      background:white;
+      border-radius:10px;
+      padding:1rem;
+      box-shadow: 0 6px 16px rgba(12,20,48,0.05);
+    }
+    section.card h2{
+      font-family: "Montserrat", sans-serif;
+      color: var(--primary);
+      font-size:1.05rem;
+      margin-bottom:0.6rem;
+    }
+
+    /* Educação e Experiência: registros verticalmente alinhados */
+    .record{
+      border-left: 3px solid var(--secondary);
+      padding:0.6rem 0.75rem;
+      margin-bottom:0.6rem;
+      border-radius:6px;
+    }
+    .record h3{ margin-bottom:0.15rem; font-size:0.98rem; color:var(--primary); }
+    .record .meta{ font-size:0.9rem; color:var(--muted); margin-bottom:0.35rem; }
+    .record p{ font-size:0.95rem; line-height:1.45; color:#111827; }
+
+    /* Habilidades: lista */
+    ul.skills{ list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; padding:0; margin-top:0.4rem; }
+    ul.skills li{
+      background: rgba(12,20,48,0.06);
+      padding:0.45rem 0.6rem;
+      border-radius:999px;
+      font-weight:600;
+      font-size:0.9rem;
+    }
+
+    /* Footer com contraste de cores */
+    footer{
+      margin-top:1.25rem;
+      background: var(--primary);
+      color: white;
+      padding:1rem;
+      border-radius:10px;
+    }
+    .footer-inner{
+      max-width: var(--max-width);
+      margin:0 auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:1rem;
+      flex-wrap:wrap;
+    }
+    .socials a{ color:white; text-decoration:none; margin-right:0.8rem; font-weight:600; }
+    .copyright{ color: rgba(255,255,255,0.85); }
+
+    /* Small helpers */
+    .muted{ color:var(--muted); font-size:0.95rem; }
+
+    /* ======== RESPONSIVE ======== */
+    @media (max-width: 1024px){
+      .sections{ grid-template-columns: 1fr; }
+      .profile-left{ max-width:220px; }
+    }
+
+    @media (max-width: 768px){
+      /* Menu vertical no mobile */
+      .nav-inner{ flex-direction:column; gap:0.6rem; align-items:flex-start; padding:0.8rem; }
+      nav ul{ flex-direction:column; width:100%; }
+      nav a{ width:100%; display:block; padding:0.6rem; }
+
+      /* Header stack: nome, foto, texto, contatos (vertical) */
+      header.profile{ flex-direction:column; align-items:center; text-align:center; gap:0.8rem; padding:1rem; }
+      .profile-left{ width:100%; max-width:420px; }
+      .profile-right{ width:100%; }
+
+      /* Ajustes do footer etc */
+      .footer-inner{ flex-direction:column; align-items:center; text-align:center; gap:0.5rem; }
+    }
+
+    /* impressão: simplificar */
+    @media print{
+      nav, footer{ display:none; }
+      body{ background:white; color:black; }
+      header.profile, section.card{ box-shadow:none; border-radius:0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav aria-label="Navegação principal">
+    <div class="nav-inner container">
+      <div class="brand">Eloiza Lopes</div>
+      <ul role="menubar" aria-label="Seções">
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#apresentacao">Apresentação</a></li>
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#educacao">Educação</a></li>
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#certificacoes">Certificações</a></li>
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#experiencia">Experiência</a></li>
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#habilidades">Habilidades</a></li>
+        <li role="none"><a role="menuitem" href="http://127.0.0.1:5500/eloiza.html#contato">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container" id="top">
+    <!-- APRESENTAÇÃO -->
+    <header class="profile" id="apresentacao" aria-labelledby="nome-e-apresentacao">
+      <div class="profile-left" aria-hidden="false">
+        <h1 id="nome-e-apresentacao">Eloiza de Fátima Gonçalves Lopes</h1>
+
+        <!-- Substitua "eloiza.jpg" pela sua imagem (coloque na mesma pasta do arquivo html) -->
+        <div class="photo" aria-hidden="true">
+          <img src="./Eloiza de F. G. Lopes — Curriculum Vitae_files/Captura de tela 2025-09-09 102002.png" alt="Foto de Eloiza de Fátima Gonçalves Lopes">
+        </div>
+
+        <div class="contact" aria-label="Informações de contato">
+          <div>Email: <a href="mailto:lolopesefg@gmail.com">lolopesefg@gmail.com</a></div>
+          <div>Telefone: <a href="tel:+5531989323996">(31) 98932-3996</a></div>
+          <div>Local: Itabira - MG</div>
+        </div>
+        <a class="btn-contact" href="http://127.0.0.1:5500/eloiza.html#contato">Ver contatos</a>
+      </div>
+
+      <div class="profile-right">
+        <div class="intro">
+          <p><strong>Profissional comprometida</strong>, com facilidade de aprendizado e adaptação a novos desafios. Possuo foco em resultados, organização e responsabilidade, buscando constantemente aprimoramento e desenvolvimento de novas competências. Tenho boa comunicação, trabalho em equipe e iniciativa para propor soluções, visando contribuir para o crescimento da empresa e evolução da minha carreira.</p>
+        </div>
+
+        <!-- resumo rápido / objetivo -->
+        <div class="muted" style="margin-top:0.4rem;">
+          <strong>Objetivo:</strong> Atuar em operações e planejamento de atividades operacionais com foco em segurança e otimização de processos.
+        </div>
+      </div>
+    </header>
+
+    <!-- SEÇÕES -->
+    <div class="sections">
+      <!-- EDUCAÇÃO -->
+      <section class="card" id="educacao" aria-labelledby="educacao-title">
+        <h2 id="educacao-title">Educação</h2>
+
+        <div class="record" role="article" aria-label="Licenciatura em Pedagogia">
+          <h3>Licenciatura em Pedagogia — UNOPAR</h3>
+          <div class="meta">2014 — 2018</div>
+          <p>Formação em Pedagogia, com ênfase em práticas educacionais e trabalho com crianças e jovens.</p>
+        </div>
+
+        <div class="record" role="article" aria-label="Bacharelado em Engenharia Mecânica">
+          <h3>Bacharelado em Engenharia Mecânica</h3>
+          <div class="meta">Início 2024 — previsão de término em 2029</div>
+          <p>Curso em andamento, foco em fundamentos mecânicos e aplicação em operações industriais.</p>
+        </div>
+      </section>
+
+      <!-- CERTIFICAÇÕES -->
+      <section class="card" id="certificacoes" aria-labelledby="certs-title">
+        <h2 id="certs-title">Certificações e Cursos</h2>
+
+        <div class="record" role="article">
+          <h3><strong>Curso de Segurança do Trabalho</strong></h3>
+          <div class="meta">2021 — 2023</div>
+          <p>Carga horária: (informar se desejar). Conteúdo voltado a práticas e normas de segurança operacional.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Curso de Mineração</strong></h3>
+          <div class="meta">2024</div>
+          <p>Conteúdo voltado a processos e operações de mineração.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Curso de Guindauto</strong></h3>
+          <div class="meta">24h — 2012 (SP Treinamentos)</div>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Curso Retroescavadeira</strong></h3>
+          <div class="meta">8h — 2019 (Titan Treinamentos)</div>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Motoniveladora</strong></h3>
+          <div class="meta">24h — 2023 (SENAR-MG)</div>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Mapeamento de área com drone / Operação</strong></h3>
+          <div class="meta">40h — 2024</div>
+        </div>
+
+        <div class="record" role="article">
+          <h3><strong>Inglês</strong></h3>
+          <div class="meta">Fisk — em curso</div>
+        </div>
+      </section>
+
+      <!-- EXPERIÊNCIA -->
+      <section class="card" id="experiencia" aria-labelledby="exp-title">
+        <h2 id="exp-title">Experiência Profissional</h2>
+
+        <div class="record" role="article">
+          <h3>Operadora de caminhão bombeado — Orica Brasil Ltda</h3>
+          <div class="meta">2021 — Atual</div>
+          <p>Operação de caminhão bombeado, monitoramento de processos, planejamento de rotas e análises operacionais com foco em segurança.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3>Operadora de Retroescavadeira — SAAE - Itabira</h3>
+          <div class="meta">2019 — 2021</div>
+          <p>Operação de retroescavadeira em obras e serviços públicos, atividades de manutenção e apoio operacional.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3>Operadora de máquinas de obra — Prefeitura de Bom Jesus do Amparo</h3>
+          <div class="meta">2018 — 2019</div>
+          <p>Operação de maquinário em obras públicas, execução de planejamento de atividades e controle de qualidade.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3>Educadora para o trânsito e trabalho</h3>
+          <div class="meta">2014 — 2018</div>
+          <p>Atuação educacional e de conscientização no trânsito, desenvolvimento de materiais e oficinas.</p>
+        </div>
+
+        <div class="record" role="article">
+          <h3>Operadora de Guindauto — Brasil Lau Rent</h3>
+          <div class="meta">2011 — 2014</div>
+          <p>Operação de guindauto com foco em segurança de carga e serviço especializado.</p>
+        </div>
+      </section>
+
+      <!-- HABILIDADES -->
+      <section class="card" id="habilidades" aria-labelledby="skills-title">
+        <h2 id="skills-title">Habilidades Técnicas</h2>
+
+        <ul class="skills" aria-label="Lista de habilidades">
+          <li>Operação de Retroescavadeira</li>
+          <li>Operação de MMU</li>
+          <li>Caminhão-pipa</li>
+          <li>Guindauto</li>
+          <li>Planejamento e execução de atividades operacionais</li>
+          <li>Organização e sequenciamento de trabalho</li>
+          <li>Análise de segurança operacional</li>
+          <li>Procedimentos de segurança do trabalho</li>
+          <li>Mapeamento de área com drone</li>
+        </ul>
+
+        <div style="margin-top:0.8rem;">
+          <p class="muted"><strong>Observação:</strong> Capacidade de monitorar e otimizar processos operacionais, com foco em prevenção de riscos e eficiência.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- RODAPÉ / CONTATOS -->
+    <footer id="contato" aria-labelledby="contato-title">
+      <div class="footer-inner">
+        <div>
+          <h3 id="contato-title" style="margin-bottom:0.25rem;">Contatos &amp; Links</h3>
+          <div class="muted">E-mail: <a href="mailto:lolopesefg@gmail.com" style="color:inherit; text-decoration:underline">lolopesefg@gmail.com</a> · Tel: <a href="tel:+5531989323996" style="color:inherit; text-decoration:underline">(31) 98932-3996</a></div>
+          <div style="margin-top:0.4rem;" class="muted">LinkedIn: <a href="https://www.linkedin.com/in/eloiza-lopes-9a1089203" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:underline">eloiza-lopes</a></div>
+          <div class="muted">GitHub: <a href="https://github.com/eloizaefg" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:underline">github.com/eloizaefg</a></div>
+        </div>
+
+        <div style="text-align:right;">
+          <div class="socials" aria-hidden="true">
+            <a href="https://www.linkedin.com/in/eloiza-lopes-9a1089203" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/eloizaefg" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <div class="copyright" style="margin-top:0.5rem;">© Eloiza de Fátima Gonçalves Lopes — Última alteração: 2025</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
